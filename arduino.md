@@ -13,6 +13,20 @@ Arduino的强大之处在于其丰富的社区和库支持，让用户能够方�
 
 ## 3. 测试代码  
 
+- 下载库文件：[Arduino](./Arduino.7z)
+
+- 打开Arduino IDE，选择“项目”，选择“导入库”，再选择“添加.ZIP库”。
+
+  ![](./media/image-20250818115459157.png)
+
+- 找到下载资料的存放位置，打开文件夹找到库文件，选择要导入的库，点击“打开”。
+
+  ![](./media/image-20250818115751547.png)
+
+- 安装成功出现的界面。
+
+  ![](./media/image-20250818115832379.png)
+
 ```cpp  
 #include <Wire.h>  
 #include "MFRC522_I2C.h"  
@@ -43,23 +57,20 @@ void loop() {
 
     Serial.println(rfid_str);  
 }  
-```  
+```
 
 ## 4. 代码说明  
 
-### 4.1 导入库文件  
-首先，导入RFID522的库文件：`#include "MFRC522_I2C.h"`，以确保可以使用RFID功能。  
-
-### 4.2 I2C初始化  
+### 4.1 I2C初始化  
 使用`Wire.begin();`进行I2C初始化，因为此模块是IIC接口的。  
 
-### 4.3 RFID模块初始化  
+### 4.2 RFID模块初始化  
 通过`mfrc522.PCD_Init();`来初始化MFRC522模块，以做好后续读取准备。  
 
-### 4.4 读取卡片  
+### 4.3 读取卡片  
 在`loop()`函数中，使用`mfrc522.PICC_IsNewCardPresent()`和`mfrc522.PICC_ReadCardSerial()`来检测和读取IC卡的信息。若成功读取卡片，将UID打印到串口监视器。  
 
-### 4.5 字符串处理  
+### 4.4 字符串处理  
 通过`String(mfrc522.uid.uidByte[i], HEX);`将读取到的UID转为16进制格式的字符串进行输出。  
 
 ## 5. 测试结果  
