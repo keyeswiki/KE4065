@@ -13,7 +13,7 @@ Arduino的强大之处在于其丰富的社区和库支持，让用户能够方�
 
 ## 3. 测试代码  
 
-- 下载库文件：[Arduino](./Arduino.7z)
+- 下载代码以及库文件：[Arduino](./Arduino.7z)
 
 - 打开Arduino IDE，选择“项目”，选择“导入库”，再选择“添加.ZIP库”。
 

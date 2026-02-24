@@ -13,6 +13,8 @@ KidsBlock是一款专为儿童和初学者设计的可视化编程工具，旨�
 
 ## 3. 测试代码  
 
+下载代码：[Kidsblock](./Kidsblock.7z)
+
 ![](media/16ebf21957c03298a75fc12cc8b72486.png)  
 
 ## 4. 代码说明  
